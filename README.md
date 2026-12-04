@@ -21,12 +21,12 @@ Monte Carlo simulation for European option pricing using Python, with a focus on
 
 - Simulation path counts: 1,000, 10,000, and 100,000
 - Repeated simulations to examine estimation variability
-- Metrics: Mean, Standard Deviation, Standard Error (SE), and Mean Absolute Error (MAE)
+- Metrics: Mean, Standard Deviation, Standard Error of the Mean, and Mean Absolute Error (MAE)
 - Convergence analysis based on the theoretical relationship `O(N^{-1/2})`
 
 ## Project Status
 
-Currently working on Monte Carlo implementation and convergence experiments for European call option pricing.
+Implemented Monte Carlo simulation for European call option pricing and conducted numerical experiments to analyze estimation variability and convergence behavior.
 
 ## Tools
 
